@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: #111;
+  min-height: 100vh;
+  display: block;
+}
+.header h1 {
+  font-size: 100px; 
+  font-weight: 700;
+  text-align: center;
+  margin: 20px 0;
+  color: #000;
+}
+
+.input-item {
+  width: 100%;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  flex-wrap: wrap; 
+  gap: 10px; 
+  margin-bottom: 20px;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+#task,
+#deadline,
+#priority,
+button {
+  height: 60px;
+  padding: 10px;
+  font-size: 20px;
+  font-weight: 400;
+  border: 2px solid black;
+  box-sizing: border-box;
+  margin-left: 10px;  
+  margin-right: 10px;
+}
+
+#task {
+  flex: 1 1 35%;
+  min-width: 220px;
+  width: 40%;
+}
+
+#deadline {
+  flex: 1 1 20%;
+  min-width: 150px;
+  font-family: "Inter", sans-serif;
+}
+
+#priority {
+  flex: 1 1 15%;
+  min-width: 130px;
+  font-family: "Inter", sans-serif;
+}
+
+.input-item button {
+  flex: 1 1 15%;
+  min-width: 120px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.input-item button:hover {
+  background-color: #333;
+}
+h2 {
+  font-size: 32px;
+  margin: 40px 0px;
+  font-weight: 600;
+}
+.list-items {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+.today-list,
+.future-list,
+.completed-list {
+  border-radius: 10px;
+  padding: 20px 25px;
+  background-color: #fff; 
+}
+
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #111;
+  text-align: left;
+  padding-bottom: 10px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+ul li {
+  background-color: #000;
+  color: #fff;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  font-size: 18px;
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+
+  
+}
+
+.btn-list {
+  display: flex;
+  gap: 10px;  
+  justify-content: flex-end; 
+  align-items: center;  
+}
+
+.complete-btn,
+.delete-btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+
+.complete-btn i,
+.delete-btn i {
+  font-size: 18px;
+}

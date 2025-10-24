@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  </head>
+  <body>
+    <main>
+      <div class="header">
+        <h1>To-Do List</h1>
+      </div>
+      <div class="input-item">
+        <input type="text" name="item name" id="task" placeholder="Item Name" />
+        <input type="date" name="date" id="deadline" placeholder="Deadline" />
+        <select id="priority">
+          <option disabled selected>Priority</option>
+          <option value="High">High</option>
+          <option value="Medium">Medium</option>
+          <option value="Low">Low</option>
+        </select>
+        <button type="button" id="add-item">Add Item</button>
+      </div>
+      <div class="list-items">
+        <div class="today-list">
+          <h2>Today's TodoList</h2>
+            <ul class="list-today">
+
+            </ul>
+        </div>
+        <div class="future-list">
+          <h2>Future TodoList</h2>
+          <ul class="list-future">
+
+          </ul>
+           </div>
+        <div class="completed-list">
+          <h2>Completed TodoList</h2>
+          <ul class="list-completed">
+
+          </ul>
+       
+      </div>
+    </main>
+     <script src="script.js"></script>
+  </body>
+ 
+</html>
